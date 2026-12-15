@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="8.6mm" height="8.6mm" viewBox="0 0 8.6 8.6">
+<defs><linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f2f0"/><stop offset="0.5" stop-color="#a9aaab"/><stop offset="1" stop-color="#e0e0de"/></linearGradient></defs><polygon points="8.024,6.375 4.300,8.450 0.576,6.375 0.576,2.225 4.300,0.150 8.024,2.225" fill="url(#n)" stroke="#6d6e70" stroke-width="0.15"/><circle cx="4.3" cy="4.3" r="3.2" fill="#c8c9ca" stroke="#77787a" stroke-width="0.25"/><circle cx="4.3" cy="4.3" r="2.55" fill="#9c9d9f"/><circle cx="4.3" cy="4.3" r="1.95" fill="#0b0b0b"/>
+</svg>

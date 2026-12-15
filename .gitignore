@@ -1,0 +1,10 @@
+build/
+dist/
+dep/
+*.so
+*.dll
+*.dylib
+tests/test_poli
+tests/render_demo
+tests/bench_poli
+tools/__pycache__/
