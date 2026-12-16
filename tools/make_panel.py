@@ -33,7 +33,7 @@ def panel():
     o.append(f'<path fill="{WHITE}" fill-rule="evenodd" d="{" ".join(T["white"])}"/>')
     o.append(f'<path fill="{CREAM}" fill-rule="evenodd" d="{" ".join(T["gold"])}"/>')
     ML.out.clear()
-    ML.text("POLISLOPE", W / 2, 8.3, 7.4, track=0.9, weight=1.25, fill=WHITE)
+    ML.text("POLISLOPE", W / 2, 7.6, 6.0, track=0.73, weight=1.25, fill=WHITE)
     o += ML.out
     return "".join(o)
 
