@@ -1,4 +1,4 @@
-"""Genera res/preview.png: el panel con mandos, jacks, tornillos y algunas luces
+"""Genera res/preview.png: el panel con mandos, jacks y algunas luces
 encendidas (como en el patch PoliSlope Basic). Uso: python3 tools/make_preview.py"""
 import json, math, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -57,9 +57,6 @@ for k, (x, y) in P.items():
     else:
         sz, j = C('PoliJack')
         out.append('<g transform="translate(%.3f,%.3f)">%s</g>' % (x - sz / 2, y - sz / 2, j))
-for x, y in ((7.5, 2.85), (94, 2.85), (7.5, 125.7), (94, 125.7)):
-    out.append('<circle cx="%s" cy="%s" r="1.5" fill="#3a3a3a" stroke="#111" stroke-width="0.15"/>'
-               '<path d="M%.2f,%.2f L%.2f,%.2f" stroke="#111" stroke-width="0.35"/>' % (x, y, x - 1, y - 0.3, x + 1, y + 0.3))
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="101.6mm" height="128.5mm" viewBox="0 0 101.6 128.5">'
        + ''.join(out) + '</svg>')
 tmp = '/tmp/polislope_preview.svg'

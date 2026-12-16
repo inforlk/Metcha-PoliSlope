@@ -453,9 +453,6 @@ struct MetchaPoliSlopeWidget : ModuleWidget {
 		                       L::CH5_OUTPUT, L::CH6_OUTPUT, L::CH7_OUTPUT, L::CH8_OUTPUT};
 		for (int i = 0; i < 8; i++) addOutput(createOutputCentered<PoliJack>(mmv(chp[i]), module, M::CH_OUTPUT + i));
 
-		// tornillos en los agujeros de la foto
-		const float sc[4][2] = {{7.5f, 2.85f}, {94.0f, 2.85f}, {7.5f, 125.7f}, {94.0f, 125.7f}};
-		for (auto& s : sc) addChild(createWidgetCentered<ScrewBlack>(mm2px(Vec(s[0], s[1]))));
 	}
 
 	void appendContextMenu(Menu* menu) override {
