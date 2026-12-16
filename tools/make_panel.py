@@ -10,7 +10,7 @@ import metcha_letters as ML
 from positions import P, BIG, BUTTONS, CVBOX, RINGS
 
 W, H = 101.6, 128.5
-BG, WHITE, CREAM, WIN = "#1b1c20", "#eef0ef", "#ecdcb4", "#3b3d41"
+BG, WHITE, CREAM, WIN = "#1d1f23", "#eef0ef", "#ecdcb4", "#3b3d41"
 T = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]
 os.makedirs(OUT + "/components", exist_ok=True)
